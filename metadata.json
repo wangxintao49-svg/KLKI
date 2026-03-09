@@ -1,0 +1,7 @@
+{
+  "name": "Remix: DeepSeek 英语学习平台",
+  "description": "一个集成了课文解析和AI助教的英语学习平台，由 DeepSeek 提供技术支持。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
